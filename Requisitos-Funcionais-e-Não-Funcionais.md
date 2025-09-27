@@ -1,5 +1,3 @@
-# Requisitos Funcionais e Não Funcionais
-
 Segue abaixo a lista de Requisitos do nosso projeto web!
 > Obs: Alguns requisitos podem ser alterados/descartados durante o desenvolvimento oficial do projeto!
 
