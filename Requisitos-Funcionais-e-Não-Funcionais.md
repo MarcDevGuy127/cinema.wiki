@@ -34,3 +34,30 @@ Segue abaixo a lista de Requisitos do nosso projeto web!
 | RF27     | O cliente poderá editar os seus dados, como: nome, telefone e email. |
 | RF28     | O administrador poderá alterar o preço dos ingressos. |
 | RF29     | O cliente poderá filtrar filmes por gêneros e categorias. |
+
+## Requisitos Não Funcionais
+| ID     | Requisito                                                      |
+|--------|----------------------------------------------------------------|
+| RNF01  | A plataforma deve ser composta por conteúdos de marketing, como: banners e anúncios. |
+| RNF02  | Deve haver uma página de suporte e ajuda aos usuários.         |
+| RNF03  | A plataforma deve ser otimizada e ter um bom desempenho.        |
+| RNF04  | A plataforma deve ser escalável para armazenar e registrar mais catálogos e usuários. |
+| RNF05  | A plataforma deve garantir a confiança do cliente, mantendo preços e dados da sessão atualizados. |
+| RNF06  | A plataforma deve garantir disponibilidade para clientes e administradores. |
+| RNF07  | A plataforma deve manter em sigilo os dados dos clientes e administradores, bem como a sua segurança. |
+| RNF08  | A plataforma deverá ordenar e priorizar títulos, de acordo com as demandas dos clientes. |
+| RNF09  | A plataforma deverá ser responsiva e compatível com periféricos e dispositivos móveis. |
+| RNF10  | A plataforma deverá ser intuitiva zelando a sua usabilidade.   |
+| RNF11  | A plataforma deverá ser acessível para usuários deficientes.   |
+| RNF12  | Caso o usuário não tenha realizado alguma reserva, deve-se indicar que não há reservas registradas. |
+| RNF13  | Durante a compra de ingressos, o usuário poderá consultar e selecionar as poltronas disponíveis no mapa da sessão. |
+| RNF14  | Após cada compra, o mapa da sessão deverá ser atualizado exibindo as poltronas disponíveis e ocupadas. |
+| RNF15  | Caso todos os ingressos de uma sessão acabem e todas as poltronas estejam reservadas deve-se indicar que a sessão está lotada. |
+| RNF16  | Caso houver redução no valor dos ingressos, deve ser sinalizado o percentual do desconto imposto no momento da compra dos ingressos. |
+| RNF17  | O cliente poderá salvar seus métodos de pagamento de forma segura para compras futuras. |
+| RNF18  | A plataforma deve oferecer tradução para o idioma inglês. |
+| RNF19  | A plataforma deve ser escalável para armazenar e registrar mais catálogos e usuários. |
+| RNF20  | A plataforma deve garantir disponibilidade para clientes e administradores. |
+| RNF21  | Os filmes deve possuir classificações como: 2D e 3D. |
+| RNF22  | A plataforma deve oferecer formas de pagamento: crédito, débito e PIX. |
+| RNF23  | O sistema deverá estar disponível 24/7, com tempo de inatividade máximo de 1% ao mês. |
