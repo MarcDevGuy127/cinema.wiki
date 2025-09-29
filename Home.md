@@ -26,7 +26,7 @@
 | --- | --- |
 | Marcelo Henrique | [`@MarcDevGuy127`](https://www.github.com/MarcDevGuy127) |
 | Ravel Camargo | [`@ravelrcamargo`](https://www.github.com/ravelrcamargo) |
-| Thiago Galego ||
+| Thiago Galego | [`@ThiGalego`](https://github.com/ThiGalego)|
 | Leornado Sadi | [`@leo`](https://www.github.com/730s)|
 
 ## Referências
