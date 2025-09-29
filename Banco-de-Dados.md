@@ -3,6 +3,8 @@
 
 ## Dicionário de Dados
 ### Entidades
+| Entidade | Descrição |
+|----|----|
 ### Atributos
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra(check) | Chave | Default | Unique |
 |------|-----------|------|---------|------|--------------|-------|---------|--------|
