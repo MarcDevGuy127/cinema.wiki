@@ -1,4 +1,4 @@
-# Modelo Entidade-Relacionamento
+# MER/DER
 ![alt](url)
 
 ## Dicionário de Dados
