@@ -19,7 +19,7 @@
 | 28/08/2025 | Criação do MER | MER | Banco de Dados |
 | 03/09/2025 | Entrega da Arquitetura Definitiva | MVC | Estrutura do Código |
 | 10/09/2025 | Apresentação do Material | Apresentação de Slides | Apresentação |
-| 29/09/2025 | Desenvolvimento Inicial | Início do Desenvolvimento | Desenvolvimento |
+| 29/09/2025 | Início do Desenvolvimento | Desenvolvimento Inicial | Desenvolvimento |
 * Cronograma do Projeto disponível nesta [`planilha`](https://docs.google.com/spreadsheets/d/1YCcuN5qFkugcc0JBx2WpJNavddgkKQ7l/edit?usp=sharing&ouid=100702440329500181245&rtpof=true&sd=true).
 * Documentação Oficial disponível neste [`documento`](https://docs.google.com/document/d/1ivgVmkhrkCcQHVvj-n5LmcobGd1ZC4NmTj32Rq-ISmE/edit?usp=sharing).
 ## Equipe
