@@ -1,8 +1,8 @@
 # Projeto WEB - Site de Cinema
 
-<p style="text-align: justify;">Este projeto de sistema de gestão de cinema, focado na experiência dos clientes e na administração do negócio , permitirá que os usuários consultem a programação de filmes, horários de sessões e disponibilidade de ingressos, além de realizar a compra online de bilhetes de forma prática e a reserva das poltronas de forma segura. Também será disponibilizado um programa de fidelidade.</p>
+<p align: "justify;">Este projeto de sistema de gestão de cinema, focado na experiência dos clientes e na administração do negócio , permitirá que os usuários consultem a programação de filmes, horários de sessões e disponibilidade de ingressos, além de realizar a compra online de bilhetes de forma prática e a reserva das poltronas de forma segura. Também será disponibilizado um programa de fidelidade.</p>
 
-<p style="text-align: justify;">No ponto de vista administrativo, o sistema oferecerá recursos para cadastro e gerenciamento de ingressos, filmes, salas, sessões e clientes, assegurando maior controle e organização. Também serão contemplados requisitos não funcionais relacionados ao desempenho, escalabilidade, segurança, usabilidade e confiabilidade, a fim de garantir uma plataforma eficiente e de fácil utilização.</p>
+<p align: "justify;">No ponto de vista administrativo, o sistema oferecerá recursos para cadastro e gerenciamento de ingressos, filmes, salas, sessões e clientes, assegurando maior controle e organização. Também serão contemplados requisitos não funcionais relacionados ao desempenho, escalabilidade, segurança, usabilidade e confiabilidade, a fim de garantir uma plataforma eficiente e de fácil utilização.</p>
 
 ***
 
