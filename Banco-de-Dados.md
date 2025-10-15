@@ -1,7 +1,7 @@
-# MER
+# MER: Modelo-Entidade-Relacionamento
 <img width="1261" height="332" alt="MER_Cinema" src="https://github.com/user-attachments/assets/1b0e4a71-6db5-4019-aefd-97596afed700" />
 
-### Relacionamentos
+## MER: Relacionamentos
 | Entidade 1 | Relação | Entidade 2 | Cardinalidade|
 |----|----|----|----|
 | Cliente | Pedir | Pedido | 1:1 |
@@ -13,15 +13,28 @@
 | Sala | Sessão | Ingresso + Filme | 1:N |
 
 
-# DER
+# DER: Diagrama-Entidade-Relacionamento
 <img width="1361" height="925" alt="CINEMAder" src="https://github.com/user-attachments/assets/a2e54d77-66e1-4deb-8600-e32992a08e81" />
 
+## DER: Relacionamentos
+| Tabela 1 | Tabela 2 | Cardinalidade|
+|----|----|----|
+| Cliente | Pedir | 1:1 |
+| Pedir | Pedido | 1:1 |
+| Pedido | Carrinho de Compras | 1:1 |
+| Carrinho de Compras | Forma de Pagamento | 1:1 |
+| Forma de Pagamento | Efetuar Pagamento | 1:1 |
+| Efetuar Pagamento | Ingresso | 1:N |
+| Ingresso | Sessão | 1:N |
+| Filme | Sessão | 1:N |
+| Sala | Sessão | 1:N |
 
 ***
 
 ## Dicionário de Dados
 > Este dicionário visa documentar e listar todos os dados, considerando: as entidades, seus atributos, PKs, FKs e relacionamentos.
-## Tabela: Cliente
+
+## Cliente
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Cliente | Armazena o ID do cliente. | int | N/A | Não | N/A | PK | N/A | Não |
@@ -32,7 +45,7 @@
 | senha | Armazena a senha de acesso do cliente. | varchar | 12 | Não | N/A | N/A | N/A | Não |
 | tipo_usuario | Informação que determina se o usuário é Cliente ou Administrador. | varchar | 10 | Não | CHECK (tipo_usuario IN ('CLIENTE', 'ADMIN')) | N/A | 'CLIENTE' | Não |
 
-## Tabela: Pedir
+## Pedir
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Cliente | Referencia o código do cliente na tabela Cliente. | int | N/A | Não | N/A | FK | N/A | Não |
@@ -40,7 +53,7 @@
 | ID_Carrinho | Referencia o código do carrinho de compras na tabela Carrinho de Compras. | int | N/A | Não | N/A | FK | N/A | Não |
 | data_pedido | Armazena a data em que o pedido foi iniciado. | date | N/A | Não | N/A | N/A | N/A | Não |
 
-## Tabela: Pedido
+## Pedido
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Pedido | Armazena o código do pedido. | int | N/A | Não | N/A | PK | N/A | Não |
@@ -49,7 +62,7 @@
 | combo_refeicao | Armazena o valor unitário do combo de refeição opcional. | int | N/A | Sim | CHECK (combo_refeicao IN ('PEQUENO', 'MÉDIO', 'GRANDE', 'FAMILIA')) | N/A | 0 | Não |
 | data_pedido | Armazena a data em que o pedido foi realizado. | date | N/A | Não | N/A | N/A | N/A | Não |
 
-## Tabela: Carrinho de Compras
+## Carrinho de Compras
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Carrinho | Armazena o código do carrinho de compras. | int | N/A | Não | N/A | PK | N/A | Não |
@@ -58,7 +71,7 @@
 | status_carrinho | Armazena a situação do carrinho de compras. | varchar | 10 | Não | CHECK (status_carrinho IN ('Pendente', 'Concluido')) | N/A | "Pendente" | Não |
 | data_criacao | Armazena a data em que o carrinho foi criado. | date | N/A | Não | N/A | N/A | N/A | Não |
 
-## Tabela: Forma de Pagamento
+## Forma de Pagamento
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Forma_Pagamento | Armazena o código da forma de pagamento. | int | N/A | Não | N/A | FK | N/A | Não |
@@ -69,7 +82,7 @@
 | data_pagamento | Armazena a data em que o pagamento foi realizado. | date | N/A | Não | N/A | N/A | N/A | Não |
 | salvar_forma | Armazena e salva a opção de pagamento. | varchar | 10 | Não | CHECK (salvar_forma IN ('Pix', 'Débito', 'Crédito')) | PK | "PIX" | Não |
 
-## Tabela: Efetuar Pagamento
+## Efetuar Pagamento
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Pedido | Refencia o código do pedido. | int | N/A | Não | N/A | FK | N/A | Não |
@@ -80,7 +93,7 @@
 | status_pagamento | Referencia a situação do pagamento. | varchar | 10 | Não | CHECK (status_pagamento IN ('Pendente', 'Concluido')) | FK | "Pendente" | Não |
 | data_pagamento | Referencia a data em que o pagamento foi realizado. | date | N/A | Não | N/A | FK | N/A | Não |
 
-## Tabela: Ingresso
+## Ingresso
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Ingresso | Armazena o código do ingresso. | int | N/A | Não | N/A | PK | N/A | Não |
@@ -91,7 +104,7 @@
 | status_ingresso | Armazena a situação do ingresso. | varchar | N/A | Não | CHECK(status_ingresso IN ('Emitido', 'Utilizado')) | N/A | "Emitido" | Não |
 | situacao_poltrona | Armazena a situação da poltrona. | varchar | N/A | Não | CHECK(situacao_poltrona IN ('Livre', 'Ocupada')) | N/A | "Ocupada" | Não |
 
-## Tabela: Sessao
+## Sessao
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Sessao | Armazena o código da sessão. | int | N/A | Não | N/A | PK | N/A | Não |
@@ -99,7 +112,7 @@
 | ID_Sala | Referencia o código da sala. | int | N/A | Não | N/A | FK | N/A | Não |
 | ID_Poltrona | Referencia o código da poltrona. | int | N/A | Não | N/A | PK | N/A | Não |
 
-## Tabela: Filme
+## Filme
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Filme | Armazena o código do filme. | int | N/A | Não | N/A | PK | N/A | Não |
@@ -111,7 +124,7 @@
 | classificacao | Armazena a classificação indicativa. | int | 2 | Não | N/A | N/A | N/A | Não |
 | sessoes | Armazena todas as sessões que exibirão o filme. | int | N/A | Não | CHECK(sessoes IN (Sessao)) | N/A | N/A | Não |
 
-## Tabela: Sala
+## Sala
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
 |------|------------|------|----------|------|----------------|--------|----------|---------|
 | ID_Sala | Armazena o código da sala. | int | N/A | Não | N/A | PK | N/A | Não |
