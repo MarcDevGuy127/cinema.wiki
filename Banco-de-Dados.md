@@ -32,7 +32,7 @@
 ***
 
 # Dicionário de Dados
-> Este dicionário visa documentar e listar todos os dados, considerando: as entidades, seus atributos, PKs, FKs e relacionamentos.
+Este dicionário visa documentar e listar todos os dados, considerando: as entidades, seus atributos, PKs, FKs e relacionamentos.
 
 ## Cliente
 | Nome | Descrição | Tipo | Tamanho | Nulo | Regra (check) | Chave | Default | Unique |
@@ -132,10 +132,25 @@
 | total_poltronas | Armazena a quantidade total de poltronas. | int | N/A | Não | N/A | N/A | N/A | Não |
 | situacao | Armazena a situação da sala. | varchar | 10 | Não | CHECK(situacao IN ('Livre', 'Lotada')) | N/A | "Livre" | Não |
 
-
-
 ***
 ## Normalização
-## 1FN
-## 2FN
-## 3FN
+
+A conceituação do banco de dados foi documentada e normalizada nas seguintes fases abaixo:
+
+## 1FN - 1° Fase de Normalização
+
+A primeira versão do DER foi constituída por várias entidades e relações.
+
+<img width="1503" height="903" alt="DER_Cinema1" src="https://github.com/user-attachments/assets/51610ee8-f389-4623-ae0a-699da140b8d9" />
+
+## 2FN - 2° Fase de Normalização
+
+Em seguida, desconsideramos algumas entidades e chegamos no seguinte resultado. Porém, ainda havia brechas para efetuar mais uma Normalização.
+
+<img width="1361" height="1015" alt="DER_Cinema4 drawio" src="https://github.com/user-attachments/assets/a3f5082f-12d1-40c3-af94-9d5b4535088b" />
+
+## 3FN - 3° Fase de Normalização
+
+Após debates em conjunto com a equipe, conseguimos chegar ao seguinte DER normalizado.
+
+<img width="1361" height="925" alt="DER_Cinema5 drawio" src="https://github.com/user-attachments/assets/fa15c3d0-8ed9-4d7f-a8db-c8c0e57928b9" />
