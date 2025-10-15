@@ -1,6 +1,12 @@
-# MER/DER
-![Imagem placeholder](https://tse2.mm.bing.net/th/id/OIP.dWR3SX_zDWIUsOpr-Z0tzQHaEv?rs=1&pid=ImgDetMain&o=7&rm=3)
+# MER
+<img width="1261" height="332" alt="MER_Cinema" src="https://github.com/user-attachments/assets/1b0e4a71-6db5-4019-aefd-97596afed700" />
+
 > Esta imagem não é oficial, apenas placeholder!
+
+# DER
+
+<img width="1361" height="925" alt="CINEMAder" src="https://github.com/user-attachments/assets/a2e54d77-66e1-4deb-8600-e32992a08e81" />
+
 
 ***
 
