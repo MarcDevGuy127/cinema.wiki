@@ -31,7 +31,7 @@
 
 ***
 
-## Dicionário de Dados
+# Dicionário de Dados
 > Este dicionário visa documentar e listar todos os dados, considerando: as entidades, seus atributos, PKs, FKs e relacionamentos.
 
 ## Cliente
