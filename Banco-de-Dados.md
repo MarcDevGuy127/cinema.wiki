@@ -14,7 +14,7 @@
 
 
 # DER: Diagrama-Entidade-Relacionamento
-<img width="1361" height="925" alt="CINEMAder" src="https://github.com/user-attachments/assets/a2e54d77-66e1-4deb-8600-e32992a08e81" />
+<img width="1361" height="925" alt="DER_Cinema" src="https://github.com/user-attachments/assets/a2e54d77-66e1-4deb-8600-e32992a08e81" />
 
 ## DER: Relacionamentos
 | Tabela 1 | Tabela 2 | Cardinalidade|
