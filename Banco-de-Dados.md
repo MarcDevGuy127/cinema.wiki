@@ -133,7 +133,7 @@ Este dicionário visa documentar e listar todos os dados, considerando: as entid
 | situacao | Armazena a situação da sala. | varchar | 10 | Não | CHECK(situacao IN ('Livre', 'Lotada')) | N/A | "Livre" | Não |
 
 ***
-## Normalização
+# Normalização
 
 A conceituação do banco de dados foi documentada e normalizada nas seguintes fases abaixo:
 
