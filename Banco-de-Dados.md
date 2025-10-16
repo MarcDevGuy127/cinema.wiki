@@ -155,8 +155,9 @@ Após debates em conjunto com a equipe, conseguimos chegar ao seguinte DER norma
 
 <img width="1361" height="925" alt="DER_Cinema" src="https://github.com/user-attachments/assets/fa15c3d0-8ed9-4d7f-a8db-c8c0e57928b9" />
 
-### Ajustes Plausíveis
+# Ajustes Plausíveis
 * Mover atributos `situacao_ingresso` para a entidade `Efetuar_Pagamento`.
 * Aplicar relação entre as entidades `Pedido` e `Carrinho de Compras`.
 * Desconsiderar datas em determinadas entidades.
 * Implementar determinados atributo, por exemplo `situacao_poltrona` para tipo booleano.
+* Diminuir FKs em determinadas entidades.
