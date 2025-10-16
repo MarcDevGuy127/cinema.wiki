@@ -163,3 +163,4 @@ Após debates em conjunto com a equipe, conseguimos chegar ao seguinte DER norma
 * Implementar determinados atributo, por exemplo `situacao_poltrona` para tipo booleano.
 * Diminuir FKs em determinadas entidades.
 * Mudar verbo de determinados relacionamentos.
+* Debater e melhorar a representação da entidade e suas chaves relacionadas à fidelidade dos clientes.
