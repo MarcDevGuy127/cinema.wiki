@@ -1,13 +1,10 @@
 # Wireframes
 Os Wireframes são os esboços/idealizações de como seriam estruturadas as telas do projeto.  
-## Tela de Cadastro - Usuário
-<img width="747" height="474" alt="image" src="https://github.com/user-attachments/assets/33a76757-f0a9-46a9-82c8-da94feef74e3" />
 
-> Descrição: Este wireframe é a conceituação inicial da tela de cadastro de usuário. 
-## Tela de Cadastro - Administrador
+## Tela de Cadastro - Administrador & Usuário
 <img width="709" height="450" alt="image" src="https://github.com/user-attachments/assets/70d45fc5-a78d-4974-96e8-c49d80df7235" />
 
-> Descrição: A tela de cadastro de Administrador agora será a mesma que o da Tela de Cadastro de Usuário
+> Descrição: Idealização inicial da tela de cadastro de Administrador/Usuário.
 
 ## Informações Gerais do Usuário e Histórico de Reservas
 <img width="929" height="713" alt="image" src="https://github.com/user-attachments/assets/cb186de9-5e2a-405e-830b-b60fda75698e" />
@@ -28,11 +25,6 @@ Os Wireframes são os esboços/idealizações de como seriam estruturadas as tel
 <img width="910" height="766" alt="image" src="https://github.com/user-attachments/assets/70549b27-c9ec-41e8-b379-3dfe5fbdb83f" />
 
 > Descrição: Esta tela seria a visualização da tela de cadastro dos filmes do catálogo na perspectiva de um administrador.
-
-## Tela de Personalização do Catálogo - Administrador
-<img width="890" height="748" alt="image" src="https://github.com/user-attachments/assets/8962f367-a0b2-42b3-ac18-206c2c164260" />
-
-> Descrição: Esta tela seria a visualização da personalização do catálogo na perspectiva de um administrador.
 
 ## Tela do Catálogo - Usuário
 <img width="650" height="415" alt="image" src="https://github.com/user-attachments/assets/868ea35b-2ccc-4b77-98e2-6bf25108775e" />
