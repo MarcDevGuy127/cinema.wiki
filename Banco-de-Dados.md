@@ -86,31 +86,31 @@ Este dicionário visa documentar e listar todos os dados, considerando: as entid
 
 A conceituação do banco de dados foi documentada e normalizada nas seguintes fases abaixo:
 
-## 1FN - 1° Fase de Normalização
+## 1° DER
 
 A primeira versão do DER foi constituída por várias entidades e relações.
 
 <img width="1503" height="903" alt="DER_Cinema1" src="https://github.com/user-attachments/assets/51610ee8-f389-4623-ae0a-699da140b8d9" />
 
-## 2FN - 2° Fase de Normalização
+## 2° DER
 
 Em seguida, desconsideramos algumas entidades e chegamos no seguinte resultado. Porém, ainda havia brechas para efetuar mais uma Normalização.
 
 <img width="1361" height="1015" alt="DER_Cinema4 drawio" src="https://github.com/user-attachments/assets/a3f5082f-12d1-40c3-af94-9d5b4535088b" />
 
-## 3FN - 3° Fase de Normalização
+## 3° DER
 
 Após debates em conjunto com a equipe, conseguimos chegar ao seguinte DER normalizado.
 
 <img width="1361" height="925" alt="DER_Cinema" src="https://github.com/user-attachments/assets/fa15c3d0-8ed9-4d7f-a8db-c8c0e57928b9" />
 
-## DER Provisório
+## 4° DER
 
 Após debates em conjunto com a equipe, eliminamos a entidade Pagamento e alocamos o pagamento para o Front-end.
 
 <img width="1610" height="702" alt="Banco de Dados" src="https://github.com/user-attachments/assets/54088752-b41c-4d56-8e27-2b1a8a4bc062" />
 
-## Modelo Final do DER
+## DER Oficial
 
 Após revisões finais, este DER foi considerado como modelo final.
 
