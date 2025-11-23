@@ -1,18 +1,6 @@
 # MER: Modelo-Entidade-Relacionamento
 <img width="1261" height="332" alt="MER_Cinema" src="https://github.com/user-attachments/assets/1b0e4a71-6db5-4019-aefd-97596afed700" />
 
-## MER: Relacionamentos
-| Entidade 1 | Relação | Entidade 2 | Cardinalidade|
-|----|----|----|----|
-| Cliente | Pedir | Pedido | 1:1 |
-| Pedido | - | Carrinho de Compras | 1:1 |
-| Carrinho de Compras | Forma de Pagamento | Efetuar Pagamento | 1:1 |
-| Efetuar Pagamento | - | Ingresso | 1:N |
-| Ingresso | Sessão | Filme + Sala | 1:N |
-| Filme | Sessão | Ingresso + Sala | 1:N |
-| Sala | Sessão | Ingresso + Filme | 1:N |
-
-
 # DER: Diagrama-Entidade-Relacionamento
 
 <img width="1152" height="560" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/03424e57-3ed5-47be-9da0-99e0a8a86874" />
