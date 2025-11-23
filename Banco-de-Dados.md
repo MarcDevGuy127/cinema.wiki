@@ -15,7 +15,7 @@
 
 # DER: Diagrama-Entidade-Relacionamento
 
-<img width="1610" height="702" alt="Banco de Dados" src="https://github.com/user-attachments/assets/54088752-b41c-4d56-8e27-2b1a8a4bc062" />
+<img width="1152" height="560" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/03424e57-3ed5-47be-9da0-99e0a8a86874" />
 
 ## DER: Relacionamentos
 | Tabela 1 | Tabela 2 | Cardinalidade|
@@ -156,8 +156,14 @@ Após debates em conjunto com a equipe, conseguimos chegar ao seguinte DER norma
 
 <img width="1361" height="925" alt="DER_Cinema" src="https://github.com/user-attachments/assets/fa15c3d0-8ed9-4d7f-a8db-c8c0e57928b9" />
 
-## Modelo Final do DER
+## DER Provisório
 
 Após debates em conjunto com a equipe, eliminamos a entidade Pagamento e alocamos o pagamento para o Front-end.
 
 <img width="1610" height="702" alt="Banco de Dados" src="https://github.com/user-attachments/assets/54088752-b41c-4d56-8e27-2b1a8a4bc062" />
+
+## Modelo Final do DER
+
+Após revisões finais, este DER foi considerado como modelo final.
+
+<img width="1152" height="560" alt="DER Final" src="https://github.com/user-attachments/assets/03424e57-3ed5-47be-9da0-99e0a8a86874" />
