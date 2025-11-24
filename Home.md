@@ -20,7 +20,7 @@
 | 03/09/2025 | Entrega da Arquitetura Definitiva | MVC | Estrutura do Código |
 | 10/09/2025 | Apresentação do Material | Apresentação de Slides | Apresentação |
 | 29/09/2025 | Início do Desenvolvimento | Desenvolvimento Inicial | Desenvolvimento |
-| 29/09/2025 | Entrega e Apresentação do Projeto | Entrega do Projeto | Entrega |
+| 26/11/2025 | Entrega e Apresentação do Projeto | Entrega do Projeto | Entrega |
 
 * Cronograma do Projeto disponível nesta [`planilha`](https://docs.google.com/spreadsheets/d/1YCcuN5qFkugcc0JBx2WpJNavddgkKQ7l/edit?usp=sharing&ouid=100702440329500181245&rtpof=true&sd=true).
 * Documentação Oficial disponível neste [`documento`](https://docs.google.com/document/d/1ivgVmkhrkCcQHVvj-n5LmcobGd1ZC4NmTj32Rq-ISmE/edit?usp=sharing).
