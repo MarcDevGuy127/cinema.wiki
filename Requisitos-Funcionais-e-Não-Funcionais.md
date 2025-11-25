@@ -36,7 +36,7 @@ Segue abaixo a lista de Requisitos do nosso projeto web!
 | RF29     | O cliente poderá filtrar filmes por gêneros e categorias. |
 
 ## Requisitos Não Funcionais
-| ID     | Requisito                                                      |
+| ID     | Descrição                                                      |
 |--------|----------------------------------------------------------------|
 | RNF01  | A plataforma deve ser composta por conteúdos de marketing, como: banners e anúncios. |
 | RNF02  | Deve haver uma página de suporte e ajuda aos usuários.         |
